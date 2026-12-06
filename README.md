@@ -3,8 +3,8 @@
 <img width="322" height="576" alt="1" src="https://github.com/user-attachments/assets/8aac0aaa-9e72-4012-b1f4-2b46f8f2167a" />
 
 
-### AI Automation Pipeline (Mobile-First)
-An enterprise-grade, mobile-first data orchestration dashboard built using React Native, Expo, and Replit. This system architecture simulates multi-stage data ingestion, processes content payloads utilizing LLM orchestration, manages transactional state persistence, and routes processed operational intelligence through concurrent delivery networks (Slack Webhooks, SMTP, and OpenAI). Designed specifically for cross-platform efficiency, the codebase implements clean architecture abstractions separating UI presentation components from core background infrastructure services.
+### Mobile-First AI Automation Pipeline
+A mobile-first dashboard built with React Native, Expo, and Replit that simulates a multi-stage AI automation pipeline. It simulates data ingestion, processes content with LLM calls, stores pipeline state, and sends results through Slack webhooks and SMTP. The code separates UI components from background services.
 
 ### System Overview & Architecture
 The application is built on a highly modular, decoupled architecture designed to mirror scalable enterprise data pipelines inside a mobile viewport.
