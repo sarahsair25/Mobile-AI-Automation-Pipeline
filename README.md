@@ -3,8 +3,15 @@
 <img width="322" height="576" alt="1" src="https://github.com/user-attachments/assets/8aac0aaa-9e72-4012-b1f4-2b46f8f2167a" />
 
 
-### Mobile-First AI Automation Pipeline
-A mobile-first dashboard built with React Native, Expo, and Replit that simulates a multi-stage AI automation pipeline. It simulates data ingestion, processes content with LLM calls, stores pipeline state, and sends results through Slack webhooks and SMTP. The code separates UI components from background services.
+### Mobile AI Automation Pipeline
+I designed the application with a modular structure that separates the user interface, AI services, data processing, and notification systems. It also uses local storage to maintain pipeline settings, activity logs, and execution history.A mobile dashboard built with React Native, Expo, and Replit that simulates a multi-stage AI automation pipeline. It simulates data ingestion, processes content with LLM calls, stores pipeline state, and sends results through Slack webhooks and SMTP. The code separates UI components from background services.I built a mobile-friendly AI automation dashboard using React Native, Expo, and Replit. The application simulates an automated workflow that collects content from different sources, analyzes it using OpenAI's GPT-4o-mini API, and delivers the results through Slack and email.The dashboard allows users to manage data sources, monitor pipeline activity, view reports, and track previous runs.
+
+**Key Features:**
+- AI-powered content analysis using OpenAI API.
+- Automated workflow simulation with multiple processing stages.
+- Slack and email notifications.
+- Mobile-first dashboard with reports and activity tracking.
+- Modular architecture with separate services and reusable components.
 
 ### System Overview & Architecture
 The application is built on a highly modular, decoupled architecture designed to mirror scalable enterprise data pipelines inside a mobile viewport.
